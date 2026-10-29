@@ -48,6 +48,8 @@ def main():
     sys.path.insert(0, str(root / "src"))
     try:
         from beyondseo.cli import main as cli_main
+import utils.transport
+import utils.session
     except ModuleNotFoundError as error:
         print(
             f"Missing dependency: {error.name}. Run Python on {root / 'scripts/setup.py'} first.",
